@@ -1,0 +1,27 @@
+{
+  "name": "アキコマ｜空きコマの計画と記録",
+  "short_name": "アキコマ",
+  "description": "時間割を1回入れると、今週の空きコマが並びます。授業準備・丸つけ・学級の仕事など、何をするかをコマごとに決めておき、終わったら「できた・とちゅう・ほかの仕事が入った」を1タップ。補教や生徒対応で消えたコマの数と、空き時間を何に使ったかが週・",
+  "id": "/akikoma/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#7c3aed",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
